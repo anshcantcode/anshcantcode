@@ -1,0 +1,21 @@
+[![AEON: Last Light — a fishing boat in a storm beneath a lighthouse. A film by Ansh.](assets/last-light.jpg)](https://github.com/anshcantcode/anshcantcode/releases/tag/last-light)
+
+**[Watch AEON: Last Light](https://github.com/anshcantcode/anshcantcode/releases/tag/last-light)** · 1:20
+
+One boat is still out when the lighthouse goes dark. I made this short film with characters, places, and experiments from my games.
+
+## Games
+
+![In-game views from Frontier, Skydance, and Microverse](assets/games.jpg)
+
+I’m Ansh. I build games that teach. I like starting with something you can see or touch—a paper plane, a shadow in a schoolyard, a drop of water—and letting you work out what’s happening by playing.
+
+**Frontier** starts with a paper plane in a school courtyard. **Skydance** takes the player from the coast to a schoolyard investigation. **Microverse** takes something familiar and changes the scale until an invisible world comes into view.
+
+## AEON Institute
+
+![Microscope bench in the AEON Institute Observatory](assets/institute.jpg)
+
+I wanted choosing a science topic to feel like walking into a room, not opening a worksheet. In the Microscope Observatory, the instrument is where the lesson starts. In the optics studio, you turn mirrors and see where the beam lands. If a prediction is wrong, AEON points back to something you can test again.
+
+One detail I care about: when a player changes the narration speed, the explanation still needs to land on the right moment in the animation. The voice work in *Last Light* uses recordings from the games in Tamil, Telugu, Kannada, Hindi, and English.
