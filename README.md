@@ -14,8 +14,10 @@ I’m Ansh. I build games that teach. I like starting with something you can see
 
 ## AEON Institute
 
-![Microscope bench in the AEON Institute Observatory](assets/institute.jpg)
+[![Microscope bench in the AEON Institute Observatory](assets/institute.jpg)](work/microscope-observatory.md)
 
-I wanted choosing a science topic to feel like walking into a room, not opening a worksheet. In the Microscope Observatory, the instrument is where the lesson starts. In the optics studio, you turn mirrors and see where the beam lands. If a prediction is wrong, AEON points back to something you can test again.
+I wanted choosing a science topic to feel like walking into a room, not opening a worksheet. In the Microscope Observatory, you prepare a slide, bring onion cells into focus, and calibrate the eyepiece to measure what you see.
+
+**[Read the case study: The Microscope Observatory](work/microscope-observatory.md)**
 
 One detail I care about: when a player changes the narration speed, the explanation still needs to land on the right moment in the animation. The voice work in *Last Light* uses recordings from the games in Tamil, Telugu, Kannada, Hindi, and English.
