@@ -18,13 +18,13 @@ I’m Ansh. I make games that teach. I like starting with stuff you’d walk pas
 
 ## AEON Institute
 
-[![Microscope bench in the AEON Institute Observatory](assets/institute.jpg)](work/microscope-observatory.md)
+**Everything Has a Switch** · 1:30 · Sound on
 
-I didn’t want the Institute to feel like a list of lessons. In the Microscope Observatory, you walk up to a bench, get an onion slide into focus, and work out how big the cells are.
+That paper plane from *Frontier* had to land somewhere.
 
-**[Read the case study: The Microscope Observatory](work/microscope-observatory.md)**
+https://github.com/user-attachments/assets/ecef8433-3310-466f-86dd-2edd0d14afd9
 
-One thing I spent a lot of time on was making sure AEON still points things out at the right moment when you change the voice speed. The voices in *Last Light* are from the games: Tamil, Telugu, Kannada, Hindi, and English.
+[Open the GitHub player](https://github.com/anshcantcode/anshcantcode/issues/3) · [HD download and English captions](https://github.com/anshcantcode/anshcantcode/releases/tag/everything-has-a-switch)
 
 ## Launcher
 
