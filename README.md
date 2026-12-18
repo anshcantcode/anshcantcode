@@ -1,8 +1,12 @@
-[![AEON: Last Light — a fishing boat in a storm beneath a lighthouse. A film by Ansh.](assets/last-light.jpg)](https://github.com/anshcantcode/anshcantcode/releases/tag/last-light)
+[![AEON: Last Light — a fishing boat in a storm beneath a lighthouse. A film by Ansh.](assets/last-light.jpg)](https://github.com/anshcantcode/anshcantcode/issues/1)
 
-**[Watch AEON: Last Light](https://github.com/anshcantcode/anshcantcode/releases/tag/last-light)** · 1:20
+**AEON: Last Light** · 1:20
 
 One boat is still out when the lighthouse goes dark. I made this short film with characters, places, and experiments from my games.
+
+https://github.com/user-attachments/assets/ab990fd6-ad8c-4a03-8c42-d0bd70c1419d
+
+[Open the GitHub player](https://github.com/anshcantcode/anshcantcode/issues/1) · [HD download and English captions](https://github.com/anshcantcode/anshcantcode/releases/tag/last-light)
 
 ## Games
 
